@@ -1,0 +1,475 @@
+﻿Year,Type,Name,Serial_No,Parent_Ministry,Revenue_Allocation,Capital_Allocation,Total_Allocation,Page_No
+2023-2024,Ministry,Ministry of Agriculture and Farmers Welfare,,Ministry of Agriculture and Farmers Welfare,124982.96,52.83,125035.79,
+2023-2024,Department,Department of Agriculture and Farmers Welfare,1.,Ministry of Agriculture and Farmers Welfare,115489.37,42.42,115531.79,1-5
+2023-2024,Department,Department of Agricultural Research and Education,2.,Ministry of Agriculture and Farmers Welfare,9493.59,10.41,9504.0,6-8
+2023-2024,Ministry,Department of Atomic Energy,,Department of Atomic Energy,9096.99,15981.5,25078.49,
+2023-2024,Department,Atomic Energy,3.,Department of Atomic Energy,9096.99,15981.5,25078.49,9-14
+2023-2024,Ministry,Ministry of AYUSH,,Ministry of AYUSH,3641.56,5.94,3647.5,
+2023-2024,Department,Ministry of Ayush,4.,Ministry of AYUSH,3641.56,5.94,3647.5,15-19
+2023-2024,Ministry,Ministry of Chemicals and Fertilisers,,Ministry of Chemicals and Fertilisers,178477.21,4.78,178481.99,
+2023-2024,Department,Department of Chemicals and Petrochemicals,5.,Ministry of Chemicals and Fertilisers,172.55,0.9,173.45,20-22
+2023-2024,Department,Department of Fertilisers,6.,Ministry of Chemicals and Fertilisers,175145.79,2.69,175148.48,23-25
+2023-2024,Department,Department of Pharmaceuticals,7.,Ministry of Chemicals and Fertilisers,3158.87,1.19,3160.06,26-29
+2023-2024,Ministry,Ministry of Civil Aviation,,Ministry of Civil Aviation,3026.7,86.66,3113.36,
+2023-2024,Department,Ministry of Civil Aviation,8.,Ministry of Civil Aviation,3026.7,86.66,3113.36,30-32
+2023-2024,Ministry,Ministry of Coal,,Ministry of Coal,190.77,1.55,192.32,
+2023-2024,Department,Ministry of Coal,9.,Ministry of Coal,190.77,1.55,192.32,33-35
+2023-2024,Ministry,Ministry of Commerce and Industry,,Ministry of Commerce and Industry,11765.36,1689.85,13455.21,
+2023-2024,Department,Department of Commerce,10.,Ministry of Commerce and Industry,5216.43,38.15,5254.58,36-40
+2023-2024,Department,Department for Promotion of Industry and Internal Trade,11.,Ministry of Commerce and Industry,6548.93,1651.7,8200.63,41-46
+2023-2024,Ministry,Ministry of Communications,,Ministry of Communications,60304.28,63088.77,123393.05,
+2023-2024,Department,Department of Posts,12.,Ministry of Communications,24417.05,1396.95,25814.0,47-48
+2023-2024,Department,Department of Telecommunications,13.,Ministry of Communications,35887.23,61691.82,97579.05,49-53
+2023-2024,Ministry,"Ministry of Consumer Affairs, Food and Public Distribution",,"Ministry of Consumer Affairs, Food and Public Distribution",205586.16,178.44,205764.6,
+2023-2024,Department,Department of Consumer Affairs,14.,"Ministry of Consumer Affairs, Food and Public Distribution",222.59,28.07,250.66,54-56
+2023-2024,Department,Department of Food and Public Distribution,15.,"Ministry of Consumer Affairs, Food and Public Distribution",205363.57,150.37,205513.94,57-60
+2023-2024,Ministry,Ministry of Cooperation,,Ministry of Cooperation,1149.38,1.0,1150.38,
+2023-2024,Department,Ministry of Cooperation,16.,Ministry of Cooperation,1149.38,1.0,1150.38,61-63
+2023-2024,Ministry,Ministry of Corporate Affairs,,Ministry of Corporate Affairs,714.19,42.0,756.19,
+2023-2024,Department,Ministry of Corporate Affairs,17.,Ministry of Corporate Affairs,714.19,42.0,756.19,64-66
+2023-2024,Ministry,Ministry of Culture,,Ministry of Culture,3114.25,285.4,3399.65,
+2023-2024,Department,Ministry of Culture,18.,Ministry of Culture,3114.25,285.4,3399.65,67-69
+2023-2024,Ministry,Ministry of Defence,,Ministry of Defence,422162.85,171374.79,593537.64,
+2023-2024,Department,Ministry of Defence (Civil),19.,Ministry of Defence,13837.71,8774.79,22612.5,70-73
+2023-2024,Department,Defence Services (Revenue),20.,Ministry of Defence,270120.14,0.0,270120.14,74-76
+2023-2024,Department,Capital Outlay on Defence Services,21.,Ministry of Defence,0.0,162600.0,162600.0,77-79
+2023-2024,Department,Defence Pensions,22.,Ministry of Defence,138205.0,0.0,138205.0,80-81
+2023-2024,Ministry,Ministry of Development of North Eastern Region,,Ministry of Development of North Eastern Region,1798.75,4093.25,5892.0,
+2023-2024,Department,Ministry of Development of North Eastern Region,23.,Ministry of Development of North Eastern Region,1798.75,4093.25,5892.0,82-85
+2023-2024,Ministry,Ministry of Earth Sciences,,Ministry of Earth Sciences,2646.07,673.81,3319.88,
+2023-2024,Department,Ministry of Earth Sciences,24.,Ministry of Earth Sciences,2646.07,673.81,3319.88,86-88
+2023-2024,Ministry,Ministry of Education,,Ministry of Education,112886.4,13.07,112899.47,
+2023-2024,Department,Department of School Education and Literacy,25.,Ministry of Education,68804.3,0.55,68804.85,89-92
+2023-2024,Department,Department of Higher Education,26.,Ministry of Education,44082.1,12.52,44094.62,93-102
+2023-2024,Ministry,Ministry of Electronics and Information Technology,,Ministry of Electronics and Information Technology,16180.36,368.68,16549.04,
+2023-2024,Department,Ministry of Electronics and Information Technology,27.,Ministry of Electronics and Information Technology,16180.36,368.68,16549.04,103-107
+2023-2024,Ministry,"Ministry of Environment, Forests and Climate Change",,"Ministry of Environment, Forests and Climate Change",2934.02,145.38,3079.4,
+2023-2024,Department,"Ministry of Environment, Forests and Climate Change",28.,"Ministry of Environment, Forests and Climate Change",2934.02,145.38,3079.4,108-112
+2023-2024,Ministry,Ministry of External Affairs,,Ministry of External Affairs,16529.79,1520.21,18050.0,
+2023-2024,Department,Ministry of External Affairs,29.,Ministry of External Affairs,16529.79,1520.21,18050.0,113-115
+2023-2024,Ministry,Ministry of Finance,,Ministry of Finance,1543366.57,146352.6,1689719.17,
+2023-2024,Department,Department of Economic Affairs,30.,Ministry of Finance,6321.62,4559.43,10881.05,116-122
+2023-2024,Department,Department of Expenditure,31.,Ministry of Finance,389.26,128.08,517.34,123-124
+2023-2024,Department,Department of Financial Services,32.,Ministry of Finance,1112.35,212.29,1324.64,125-130
+2023-2024,Department,Department of Public Enterprises,33.,Ministry of Finance,32.15,0.9,33.05,131-132
+2023-2024,Department,Department of Investment and Public Asset Management (DIPAM),34.,Ministry of Finance,93.46,1.46,94.92,133-133
+2023-2024,Department,Department of Revenue,35.,Ministry of Finance,146227.84,119.84,146347.68,134-137
+2023-2024,Department,Direct Taxes,36.,Ministry of Finance,8282.87,1608.0,9890.87,138-139
+2023-2024,Department,Indirect Taxes,37.,Ministry of Finance,36305.08,2205.0,38510.08,140-142
+2023-2024,Department,Indian Audit and Accounts Department,38.,Ministry of Finance,5669.93,136.2,5806.13,143-144
+2023-2024,Department,Interest Payments,39.,Ministry of Finance,1079971.0,0.0,1079971.0,145-147
+2023-2024,Department,Repayment of Debt,40.,Ministry of Finance,0.0,0.0,0.0,148-149
+2023-2024,Department,Pensions,41.,Ministry of Finance,71701.0,0.0,71701.0,150-151
+2023-2024,Department,Transfers to States,42.,Ministry of Finance,187260.01,137381.4,324641.41,152-154
+2023-2024,Ministry,"Ministry of Fisheries, Animal Husbandry and Dairying",,"Ministry of Fisheries, Animal Husbandry and Dairying",6517.46,59.16,6576.62,
+2023-2024,Department,Department of Fisheries,43.,"Ministry of Fisheries, Animal Husbandry and Dairying",2228.37,20.4,2248.77,155-156
+2023-2024,Department,Department of Animal Husbandry and Dairying,44.,"Ministry of Fisheries, Animal Husbandry and Dairying",4289.09,38.76,4327.85,157-159
+2023-2024,Ministry,Ministry of Food Processing Industries,,Ministry of Food Processing Industries,3285.19,2.46,3287.65,
+2023-2024,Department,Ministry of Food Processing Industries,45.,Ministry of Food Processing Industries,3285.19,2.46,3287.65,160-161
+2023-2024,Ministry,Ministry of Health and Family Welfare,,Ministry of Health and Family Welfare,83853.86,5301.14,89155.0,
+2023-2024,Department,Department of Health and Family Welfare,46.,Ministry of Health and Family Welfare,80874.66,5300.34,86175.0,162-170
+2023-2024,Department,Department of Health Research,47.,Ministry of Health and Family Welfare,2979.2,0.8,2980.0,171-172
+2023-2024,Ministry,Ministry of Heavy Industries,,Ministry of Heavy Industries,6145.32,26.31,6171.63,
+2023-2024,Department,Ministry of Heavy Industries,48.,Ministry of Heavy Industries,6145.32,26.31,6171.63,173-175
+2023-2024,Ministry,Ministry of Home Affairs,,Ministry of Home Affairs,178016.18,18018.76,196034.94,
+2023-2024,Department,Ministry of Home Affairs,49.,Ministry of Home Affairs,5472.44,428.87,5901.31,176-179
+2023-2024,Department,Cabinet,50.,Ministry of Home Affairs,969.18,289.5,1258.68,180-181
+2023-2024,Department,Police,51.,Ministry of Home Affairs,115946.87,11809.87,127756.74,182-186
+2023-2024,Department,Andaman and Nicobar Islands,52.,Ministry of Home Affairs,5481.96,505.18,5987.14,187-190
+2023-2024,Department,Chandigarh,53.,Ministry of Home Affairs,4834.07,602.03,5436.1,191-193
+2023-2024,Department,Dadra and Nagar Haveli and Daman and Diu,54.,Ministry of Home Affairs,1526.86,948.14,2475.0,194-196
+2023-2024,Department,Ladakh,55.,Ministry of Home Affairs,2808.08,3149.92,5958.0,197-199
+2023-2024,Department,Lakshadweep,56.,Ministry of Home Affairs,1109.52,285.23,1394.75,200-202
+2023-2024,Department,Transfers to Delhi,57.,Ministry of Home Affairs,1168.0,0.01,1168.01,203-204
+2023-2024,Department,Transfers to Jammu and Kashmir,58.,Ministry of Home Affairs,35581.44,0.0,35581.44,205-206
+2023-2024,Department,Transfers to Puducherry,59.,Ministry of Home Affairs,3117.76,0.01,3117.77,207-207
+2023-2024,Ministry,Ministry of Housing and Urban Affairs,,Ministry of Housing and Urban Affairs,50434.33,25997.27,76431.6,
+2023-2024,Department,Ministry of Housing and Urban Affairs,60.,Ministry of Housing and Urban Affairs,50434.33,25997.27,76431.6,208-214
+2023-2024,Ministry,Ministry of Information and Broadcasting,,Ministry of Information and Broadcasting,4661.16,30.84,4692.0,
+2023-2024,Department,Ministry of Information and Broadcasting,61.,Ministry of Information and Broadcasting,4661.16,30.84,4692.0,215-218
+2023-2024,Ministry,Ministry of Jal Shakti,,Ministry of Jal Shakti,96915.99,361.68,97277.67,
+2023-2024,Department,"Department of Water Resources, River Development and Ganga Rejuvenation",62.,Ministry of Jal Shakti,19694.19,360.48,20054.67,219-225
+2023-2024,Department,Department of Drinking Water and Sanitation,63.,Ministry of Jal Shakti,77221.8,1.2,77223.0,226-228
+2023-2024,Ministry,Ministry of Labour and Employment,,Ministry of Labour and Employment,13183.86,37.87,13221.73,
+2023-2024,Department,Ministry of Labour and Employment,64.,Ministry of Labour and Employment,13183.86,37.87,13221.73,229-232
+2023-2024,Ministry,Ministry of Law and Justice,,Ministry of Law and Justice,2749.8,2002.78,4752.58,
+2023-2024,Department,Law and Justice,65.,Ministry of Law and Justice,2030.65,1944.78,3975.43,233-235
+2023-2024,Department,Election Commission,66.,Ministry of Law and Justice,312.0,28.0,340.0,236-236
+2023-2024,Department,Supreme Court of India,67.,Ministry of Law and Justice,407.15,30.0,437.15,237-237
+2023-2024,Ministry,"Ministry of Micro, Small and Medium Enterprises",,"Ministry of Micro, Small and Medium Enterprises",21543.43,594.52,22137.95,
+2023-2024,Department,"Ministry of Micro, Small and Medium Enterprises",68.,"Ministry of Micro, Small and Medium Enterprises",21543.43,594.52,22137.95,238-245
+2023-2024,Ministry,Ministry of Mines,,Ministry of Mines,1834.48,77.12,1911.6,
+2023-2024,Department,Ministry of Mines,69.,Ministry of Mines,1834.48,77.12,1911.6,246-248
+2023-2024,Ministry,Ministry of Minority Affairs,,Ministry of Minority Affairs,3032.6,65.0,3097.6,
+2023-2024,Department,Ministry of Minority Affairs,70.,Ministry of Minority Affairs,3032.6,65.0,3097.6,249-253
+2023-2024,Ministry,Ministry of New and Renewable Energy,,Ministry of New and Renewable Energy,10210.35,11.65,10222.0,
+2023-2024,Department,Ministry of New and Renewable Energy,71.,Ministry of New and Renewable Energy,10210.35,11.65,10222.0,254-258
+2023-2024,Ministry,Ministry of Panchayati Raj,,Ministry of Panchayati Raj,993.27,23.15,1016.42,
+2023-2024,Department,Ministry of Panchayati Raj,72.,Ministry of Panchayati Raj,993.27,23.15,1016.42,259-260
+2023-2024,Ministry,Ministry of Parliamentary Affairs,,Ministry of Parliamentary Affairs,59.0,4.0,63.0,
+2023-2024,Department,Ministry of Parliamentary Affairs,73.,Ministry of Parliamentary Affairs,59.0,4.0,63.0,261-261
+2023-2024,Ministry,"Ministry of Personnel, Public Grievances and Pensions",,"Ministry of Personnel, Public Grievances and Pensions",1975.23,276.97,2252.2,
+2023-2024,Department,"Ministry of Personnel, Public Grievances and Pensions",74.,"Ministry of Personnel, Public Grievances and Pensions",1932.02,275.72,2207.74,262-264
+2023-2024,Department,Central Vigilance Commission,75.,"Ministry of Personnel, Public Grievances and Pensions",43.21,1.25,44.46,265-265
+2023-2024,Ministry,Ministry of Petroleum and Natural Gas,,Ministry of Petroleum and Natural Gas,5498.74,35508.98,41007.72,
+2023-2024,Department,Ministry of Petroleum and Natural Gas,76.,Ministry of Petroleum and Natural Gas,5498.74,35508.98,41007.72,266-269
+2023-2024,Ministry,Ministry of Planning,,Ministry of Planning,805.73,18.66,824.39,
+2023-2024,Department,Ministry of Planning,77.,Ministry of Planning,805.73,18.66,824.39,270-271
+2023-2024,Ministry,"Ministry of Ports, Shipping and Waterways",,"Ministry of Ports, Shipping and Waterways",1150.53,1068.21,2218.74,
+2023-2024,Department,"Ministry of Ports, Shipping and Waterways",78.,"Ministry of Ports, Shipping and Waterways",1150.53,1068.21,2218.74,272-275
+2023-2024,Ministry,Ministry of Power,,Ministry of Power,20654.52,16.8,20671.32,
+2023-2024,Department,Ministry of Power,79.,Ministry of Power,20654.52,16.8,20671.32,276-281
+2023-2024,Ministry,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",1716.15,69.71,1785.86,
+2023-2024,Department,"Staff, Household and Allowances of the President",80.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",87.73,2.41,90.14,282-282
+2023-2024,Department,Lok Sabha,81.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",786.51,35.49,822.0,283-284
+2023-2024,Department,Rajya Sabha,82.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",474.35,10.06,484.41,285-286
+2023-2024,Department,Secretariat of the Vice-President,83.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",9.1,0.21,9.31,287-287
+2023-2024,Department,Union Public Service Commission,84.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",358.46,21.54,380.0,288-288
+2023-2024,Ministry,Ministry of Railways,,Ministry of Railways,1267.51,240000.0,241267.51,
+2023-2024,Department,Ministry of Railways,85.,Ministry of Railways,1267.51,240000.0,241267.51,289-293
+2023-2024,Ministry,Ministry of Road Transport and Highways,,Ministry of Road Transport and Highways,11829.18,258605.53,270434.71,
+2023-2024,Department,Ministry of Road Transport and Highways,86.,Ministry of Road Transport and Highways,11829.18,258605.53,270434.71,294-297
+2023-2024,Ministry,Ministry of Rural Development,,Ministry of Rural Development,159959.45,4.78,159964.23,
+2023-2024,Department,Department of Rural Development,87.,Ministry of Rural Development,157541.48,3.52,157545.0,298-302
+2023-2024,Department,Department of Land Resources,88.,Ministry of Rural Development,2417.97,1.26,2419.23,303-305
+2023-2024,Ministry,Ministry of Science and Technology,,Ministry of Science and Technology,16263.66,97.76,16361.42,
+2023-2024,Department,Department of Science and Technology,89.,Ministry of Science and Technology,7842.75,88.3,7931.05,306-308
+2023-2024,Department,Department of Biotechnology,90.,Ministry of Science and Technology,2683.86,0.0,2683.86,309-310
+2023-2024,Department,Department of Scientific and Industrial Research,91.,Ministry of Science and Technology,5737.05,9.46,5746.51,311-312
+2023-2024,Ministry,Ministry of Skill Development and Entrepreneurship,,Ministry of Skill Development and Entrepreneurship,3418.07,99.24,3517.31,
+2023-2024,Department,Ministry of Skill Development and Entrepreneurship,92.,Ministry of Skill Development and Entrepreneurship,3418.07,99.24,3517.31,313-315
+2023-2024,Ministry,Ministry of Social Justice and Empowerment,,Ministry of Social Justice and Empowerment,13931.06,141.11,14072.17,
+2023-2024,Department,Department of Social Justice and Empowerment,93.,Ministry of Social Justice and Empowerment,12706.97,140.05,12847.02,316-322
+2023-2024,Department,Department of Empowerment of Persons with Disabilities,94.,Ministry of Social Justice and Empowerment,1224.09,1.06,1225.15,323-325
+2023-2024,Ministry,Department of Space,,Department of Space,6187.1,6356.81,12543.91,
+2023-2024,Department,Department of Space,95.,Department of Space,6187.1,6356.81,12543.91,326-328
+2023-2024,Ministry,Ministry of Statistics and Programme Implementation,,Ministry of Statistics and Programme Implementation,5409.92,33.48,5443.4,
+2023-2024,Department,Ministry of Statistics and Programme Implementation,96.,Ministry of Statistics and Programme Implementation,5409.92,33.48,5443.4,329-330
+2023-2024,Ministry,Ministry of Steel,,Ministry of Steel,67.98,2.17,70.15,
+2023-2024,Department,Ministry of Steel,97.,Ministry of Steel,67.98,2.17,70.15,331-332
+2023-2024,Ministry,Ministry of Textiles,,Ministry of Textiles,4362.53,26.81,4389.34,
+2023-2024,Department,Ministry of Textiles,98.,Ministry of Textiles,4362.53,26.81,4389.34,333-338
+2023-2024,Ministry,Ministry of Tourism,,Ministry of Tourism,2400.0,0.0,2400.0,
+2023-2024,Department,Ministry of Tourism,99.,Ministry of Tourism,2400.0,0.0,2400.0,339-342
+2023-2024,Ministry,Ministry of Tribal Affairs,,Ministry of Tribal Affairs,12414.95,46.93,12461.88,
+2023-2024,Department,Ministry of Tribal Affairs,100.,Ministry of Tribal Affairs,12414.95,46.93,12461.88,343-347
+2023-2024,Ministry,Ministry of Women and Child Development,,Ministry of Women and Child Development,25443.67,5.08,25448.75,
+2023-2024,Department,Ministry of Women and Child Development,101.,Ministry of Women and Child Development,25443.67,5.08,25448.75,348-350
+2023-2024,Ministry,Ministry of Youth Affairs and Sports,,Ministry of Youth Affairs and Sports,3389.56,7.76,3397.32,
+2023-2024,Department,Ministry of Youth Affairs and Sports,102.,Ministry of Youth Affairs and Sports,3389.56,7.76,3397.32,351-354
+2024-2025,Ministry,Ministry of Agriculture and Farmers Welfare,,Ministry of Agriculture and Farmers Welfare,127367.74,102.14,127469.88,
+2024-2025,Department,Department of Agriculture and Farmers Welfare,1.,Ministry of Agriculture and Farmers Welfare,117433.15,95.64,117528.79,1-7
+2024-2025,Department,Department of Agricultural Research and Education,2.,Ministry of Agriculture and Farmers Welfare,9934.59,6.5,9941.09,8-12
+2024-2025,Ministry,Department of Atomic Energy,,Department of Atomic Energy,11108.19,13860.79,24968.98,
+2024-2025,Department,Atomic Energy,3.,Department of Atomic Energy,11108.19,13860.79,24968.98,13-18
+2024-2025,Ministry,Ministry of AYUSH,,Ministry of AYUSH,3703.74,8.75,3712.49,
+2024-2025,Department,Ministry of Ayush,4.,Ministry of AYUSH,3703.74,8.75,3712.49,19-22
+2024-2025,Ministry,Ministry of Chemicals and Fertilisers,,Ministry of Chemicals and Fertilisers,168372.71,7.1,168379.81,
+2024-2025,Department,Department of Chemicals and Petrochemicals,5.,Ministry of Chemicals and Fertilisers,136.82,2.23,139.05,23-24
+2024-2025,Department,Department of Fertilisers,6.,Ministry of Chemicals and Fertilisers,164147.2,3.61,164150.81,25-27
+2024-2025,Department,Department of Pharmaceuticals,7.,Ministry of Chemicals and Fertilisers,4088.69,1.26,4089.95,28-31
+2024-2025,Ministry,Ministry of Civil Aviation,,Ministry of Civil Aviation,2257.79,42.21,2300.0,
+2024-2025,Department,Ministry of Civil Aviation,8.,Ministry of Civil Aviation,2257.79,42.21,2300.0,32-34
+2024-2025,Ministry,Ministry of Coal,,Ministry of Coal,190.35,2.2,192.55,
+2024-2025,Department,Ministry of Coal,9.,Ministry of Coal,190.35,2.2,192.55,35-36
+2024-2025,Ministry,Ministry of Commerce and Industry,,Ministry of Commerce and Industry,8941.02,1463.61,10404.63,
+2024-2025,Department,Department of Commerce,10.,Ministry of Commerce and Industry,3920.33,59.22,3979.55,37-41
+2024-2025,Department,Department for Promotion of Industry and Internal Trade,11.,Ministry of Commerce and Industry,5020.69,1404.39,6425.08,42-47
+2024-2025,Ministry,Ministry of Communications,,Ministry of Communications,51535.04,85720.1,137255.14,
+2024-2025,Department,Department of Posts,12.,Ministry of Communications,24115.87,1262.6,25378.47,48-49
+2024-2025,Department,Department of Telecommunications,13.,Ministry of Communications,27419.17,84457.5,111876.67,50-54
+2024-2025,Ministry,"Ministry of Consumer Affairs, Food and Public Distribution",,"Ministry of Consumer Affairs, Food and Public Distribution",213213.51,109.86,213323.37,
+2024-2025,Department,Department of Consumer Affairs,14.,"Ministry of Consumer Affairs, Food and Public Distribution",237.3,66.32,303.62,55-57
+2024-2025,Department,Department of Food and Public Distribution,15.,"Ministry of Consumer Affairs, Food and Public Distribution",212976.21,43.54,213019.75,58-61
+2024-2025,Ministry,Ministry of Cooperation,,Ministry of Cooperation,1182.38,1.01,1183.39,
+2024-2025,Department,Ministry of Cooperation,16.,Ministry of Cooperation,1182.38,1.01,1183.39,62-64
+2024-2025,Ministry,Ministry of Corporate Affairs,,Ministry of Corporate Affairs,611.96,55.1,667.06,
+2024-2025,Department,Ministry of Corporate Affairs,17.,Ministry of Corporate Affairs,611.96,55.1,667.06,65-66
+2024-2025,Ministry,Ministry of Culture,,Ministry of Culture,3070.92,190.01,3260.93,
+2024-2025,Department,Ministry of Culture,18.,Ministry of Culture,3070.92,190.01,3260.93,67-69
+2024-2025,Ministry,Ministry of Defence,,Ministry of Defence,439300.0,182240.85,621540.85,
+2024-2025,Department,Ministry of Defence (Civil),19.,Ministry of Defence,15322.33,10240.85,25563.18,70-73
+2024-2025,Department,Defence Services (Revenue),20.,Ministry of Defence,282772.67,0.0,282772.67,74-75
+2024-2025,Department,Capital Outlay on Defence Services,21.,Ministry of Defence,0.0,172000.0,172000.0,76-78
+2024-2025,Department,Defence Pensions,22.,Ministry of Defence,141205.0,0.0,141205.0,79-79
+2024-2025,Ministry,Ministry of Development of North Eastern Region,,Ministry of Development of North Eastern Region,2040.68,3859.32,5900.0,
+2024-2025,Department,Ministry of Development of North Eastern Region,23.,Ministry of Development of North Eastern Region,2040.68,3859.32,5900.0,80-83
+2024-2025,Ministry,Ministry of Earth Sciences,,Ministry of Earth Sciences,1963.49,558.34,2521.83,
+2024-2025,Department,Ministry of Earth Sciences,24.,Ministry of Earth Sciences,1963.49,558.34,2521.83,84-86
+2024-2025,Ministry,Ministry of Education,,Ministry of Education,120620.05,7.82,120627.87,
+2024-2025,Department,Department of School Education and Literacy,25.,Ministry of Education,73007.34,0.76,73008.1,87-90
+2024-2025,Department,Department of Higher Education,26.,Ministry of Education,47612.71,7.06,47619.77,91-100
+2024-2025,Ministry,Ministry of Electronics and Information Technology,,Ministry of Electronics and Information Technology,20804.14,581.01,21385.15,
+2024-2025,Department,Ministry of Electronics and Information Technology,27.,Ministry of Electronics and Information Technology,20804.14,581.01,21385.15,101-105
+2024-2025,Ministry,"Ministry of Environment, Forests and Climate Change",,"Ministry of Environment, Forests and Climate Change",3172.28,93.25,3265.53,
+2024-2025,Department,"Ministry of Environment, Forests and Climate Change",28.,"Ministry of Environment, Forests and Climate Change",3172.28,93.25,3265.53,106-111
+2024-2025,Ministry,Ministry of External Affairs,,Ministry of External Affairs,20479.49,1675.18,22154.67,
+2024-2025,Department,Ministry of External Affairs,29.,Ministry of External Affairs,20479.49,1675.18,22154.67,112-114
+2024-2025,Ministry,Ministry of Finance,,Ministry of Finance,1629474.27,220754.6,1850228.87,
+2024-2025,Department,Department of Economic Affairs,30.,Ministry of Finance,9524.64,74051.72,83576.36,115-120
+2024-2025,Department,Department of Expenditure,31.,Ministry of Finance,412.68,91.46,504.14,121-122
+2024-2025,Department,Department of Financial Services,32.,Ministry of Finance,2783.21,61.94,2845.15,123-127
+2024-2025,Department,Department of Public Enterprises,33.,Ministry of Finance,25.91,0.69,26.6,128-129
+2024-2025,Department,Department of Investment and Public Asset Management (DIPAM),34.,Ministry of Finance,48.27,1.47,49.74,130-130
+2024-2025,Department,Department of Revenue,35.,Ministry of Finance,151449.33,411.36,151860.69,131-133
+2024-2025,Department,Direct Taxes,36.,Ministry of Finance,9025.42,1312.96,10338.38,134-135
+2024-2025,Department,Indirect Taxes,37.,Ministry of Finance,38859.36,2238.62,41097.98,136-138
+2024-2025,Department,Indian Audit and Accounts Department,38.,Ministry of Finance,5785.98,175.5,5961.48,139-141
+2024-2025,Department,Interest Payments,39.,Ministry of Finance,1190440.29,0.0,1190440.29,142-143
+2024-2025,Department,Repayment of Debt,40.,Ministry of Finance,0.0,0.0,0.0,144-145
+2024-2025,Department,Pensions,41.,Ministry of Finance,76741.0,0.0,76741.0,146-147
+2024-2025,Department,Transfers to States,42.,Ministry of Finance,144378.18,142408.88,286787.06,148-150
+2024-2025,Ministry,"Ministry of Fisheries, Animal Husbandry and Dairying",,"Ministry of Fisheries, Animal Husbandry and Dairying",6849.07,256.67,7105.74,
+2024-2025,Department,Department of Fisheries,43.,"Ministry of Fisheries, Animal Husbandry and Dairying",2565.5,19.0,2584.5,151-152
+2024-2025,Department,Department of Animal Husbandry and Dairying,44.,"Ministry of Fisheries, Animal Husbandry and Dairying",4283.57,237.67,4521.24,153-156
+2024-2025,Ministry,Ministry of Food Processing Industries,,Ministry of Food Processing Industries,3287.46,2.54,3290.0,
+2024-2025,Department,Ministry of Food Processing Industries,45.,Ministry of Food Processing Industries,3287.46,2.54,3290.0,157-158
+2024-2025,Ministry,Ministry of Health and Family Welfare,,Ministry of Health and Family Welfare,86306.15,4352.48,90658.63,
+2024-2025,Department,Department of Health and Family Welfare,46.,Ministry of Health and Family Welfare,83305.28,4351.62,87656.9,159-168
+2024-2025,Department,Department of Health Research,47.,Ministry of Health and Family Welfare,3000.87,0.86,3001.73,169-170
+2024-2025,Ministry,Ministry of Heavy Industries,,Ministry of Heavy Industries,6727.2,1.8,6729.0,
+2024-2025,Department,Ministry of Heavy Industries,48.,Ministry of Heavy Industries,6727.2,1.8,6729.0,171-173
+2024-2025,Ministry,Ministry of Home Affairs,,Ministry of Home Affairs,185242.55,17626.15,202868.7,
+2024-2025,Department,Ministry of Home Affairs,49.,Ministry of Home Affairs,5365.8,367.71,5733.51,174-177
+2024-2025,Department,Cabinet,50.,Ministry of Home Affairs,1159.26,89.65,1248.91,178-179
+2024-2025,Department,Police,51.,Ministry of Home Affairs,120588.1,11757.37,132345.47,180-185
+2024-2025,Department,Andaman and Nicobar Islands,52.,Ministry of Home Affairs,5399.24,467.13,5866.37,186-193
+2024-2025,Department,Chandigarh,53.,Ministry of Home Affairs,5327.62,535.0,5862.62,194-198
+2024-2025,Department,Dadra and Nagar Haveli and Daman and Diu,54.,Ministry of Home Affairs,1632.71,1016.26,2648.97,199-203
+2024-2025,Department,Ladakh,55.,Ministry of Home Affairs,2881.84,3076.16,5958.0,204-209
+2024-2025,Department,Lakshadweep,56.,Ministry of Home Affairs,1173.25,316.85,1490.1,210-214
+2024-2025,Department,Transfers to Delhi,57.,Ministry of Home Affairs,1168.0,0.01,1168.01,215-215
+2024-2025,Department,Transfers to Jammu and Kashmir,58.,Ministry of Home Affairs,37277.74,0.0,37277.74,216-216
+2024-2025,Department,Transfers to Puducherry,59.,Ministry of Home Affairs,3268.99,0.01,3269.0,217-217
+2024-2025,Ministry,Ministry of Housing and Urban Affairs,,Ministry of Housing and Urban Affairs,48897.1,28626.48,77523.58,
+2024-2025,Department,Ministry of Housing and Urban Affairs,60.,Ministry of Housing and Urban Affairs,48897.1,28626.48,77523.58,218-224
+2024-2025,Ministry,Ministry of Information and Broadcasting,,Ministry of Information and Broadcasting,4303.71,38.84,4342.55,
+2024-2025,Department,Ministry of Information and Broadcasting,61.,Ministry of Information and Broadcasting,4303.71,38.84,4342.55,225-227
+2024-2025,Ministry,Ministry of Jal Shakti,,Ministry of Jal Shakti,98017.15,401.64,98418.79,
+2024-2025,Department,"Department of Water Resources, River Development and Ganga Rejuvenation",62.,Ministry of Jal Shakti,20627.97,400.14,21028.11,228-235
+2024-2025,Department,Department of Drinking Water and Sanitation,63.,Ministry of Jal Shakti,77389.18,1.5,77390.68,236-237
+2024-2025,Ministry,Ministry of Labour and Employment,,Ministry of Labour and Employment,12481.88,49.59,12531.47,
+2024-2025,Department,Ministry of Labour and Employment,64.,Ministry of Labour and Employment,12481.88,49.59,12531.47,238-241
+2024-2025,Ministry,Ministry of Law and Justice,,Ministry of Law and Justice,6336.39,125.31,6461.7,
+2024-2025,Department,Law and Justice,65.,Ministry of Law and Justice,5573.79,80.53,5654.32,242-244
+2024-2025,Department,Election Commission,66.,Ministry of Law and Justice,306.06,15.83,321.89,245-245
+2024-2025,Department,Supreme Court of India,67.,Ministry of Law and Justice,456.54,28.95,485.49,246-246
+2024-2025,Ministry,"Ministry of Micro, Small and Medium Enterprises",,"Ministry of Micro, Small and Medium Enterprises",21549.87,588.08,22137.95,
+2024-2025,Department,"Ministry of Micro, Small and Medium Enterprises",68.,"Ministry of Micro, Small and Medium Enterprises",21549.87,588.08,22137.95,247-254
+2024-2025,Ministry,Ministry of Mines,,Ministry of Mines,1895.64,45.42,1941.06,
+2024-2025,Department,Ministry of Mines,69.,Ministry of Mines,1895.64,45.42,1941.06,255-257
+2024-2025,Ministry,Ministry of Minority Affairs,,Ministry of Minority Affairs,3179.49,3.75,3183.24,
+2024-2025,Department,Ministry of Minority Affairs,70.,Ministry of Minority Affairs,3179.49,3.75,3183.24,258-262
+2024-2025,Ministry,Ministry of New and Renewable Energy,,Ministry of New and Renewable Energy,12832.55,17.45,12850.0,
+2024-2025,Department,Ministry of New and Renewable Energy,71.,Ministry of New and Renewable Energy,12832.55,17.45,12850.0,263-266
+2024-2025,Ministry,Ministry of Panchayati Raj,,Ministry of Panchayati Raj,1161.2,22.44,1183.64,
+2024-2025,Department,Ministry of Panchayati Raj,72.,Ministry of Panchayati Raj,1161.2,22.44,1183.64,267-268
+2024-2025,Ministry,Ministry of Parliamentary Affairs,,Ministry of Parliamentary Affairs,59.7,4.3,64.0,
+2024-2025,Department,Ministry of Parliamentary Affairs,73.,Ministry of Parliamentary Affairs,59.7,4.3,64.0,269-269
+2024-2025,Ministry,"Ministry of Personnel, Public Grievances and Pensions",,"Ministry of Personnel, Public Grievances and Pensions",2007.32,277.55,2284.87,
+2024-2025,Department,"Ministry of Personnel, Public Grievances and Pensions",74.,"Ministry of Personnel, Public Grievances and Pensions",1957.63,275.93,2233.56,270-272
+2024-2025,Department,Central Vigilance Commission,75.,"Ministry of Personnel, Public Grievances and Pensions",49.69,1.62,51.31,273-273
+2024-2025,Ministry,Ministry of Petroleum and Natural Gas,,Ministry of Petroleum and Natural Gas,14304.99,15408.01,29713.0,
+2024-2025,Department,Ministry of Petroleum and Natural Gas,76.,Ministry of Petroleum and Natural Gas,14304.99,15408.01,29713.0,274-277
+2024-2025,Ministry,Ministry of Planning,,Ministry of Planning,818.3,18.96,837.26,
+2024-2025,Department,Ministry of Planning,77.,Ministry of Planning,818.3,18.96,837.26,278-279
+2024-2025,Ministry,"Ministry of Ports, Shipping and Waterways",,"Ministry of Ports, Shipping and Waterways",1267.62,1077.93,2345.55,
+2024-2025,Department,"Ministry of Ports, Shipping and Waterways",78.,"Ministry of Ports, Shipping and Waterways",1267.62,1077.93,2345.55,280-283
+2024-2025,Ministry,Ministry of Power,,Ministry of Power,19984.18,517.82,20502.0,
+2024-2025,Department,Ministry of Power,79.,Ministry of Power,19984.18,517.82,20502.0,284-289
+2024-2025,Ministry,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",1724.75,152.85,1877.6,
+2024-2025,Department,"Staff, Household and Allowances of the President",80.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",108.09,36.09,144.18,290-290
+2024-2025,Department,Lok Sabha,81.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",782.77,79.23,862.0,291-291
+2024-2025,Department,Rajya Sabha,82.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",418.42,15.68,434.1,292-293
+2024-2025,Department,Secretariat of the Vice-President,83.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",11.3,0.31,11.61,294-294
+2024-2025,Department,Union Public Service Commission,84.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",404.17,21.54,425.71,295-295
+2024-2025,Ministry,Ministry of Railways,,Ministry of Railways,3393.0,252000.0,255393.0,
+2024-2025,Department,Ministry of Railways,85.,Ministry of Railways,3393.0,252000.0,255393.0,296-301
+2024-2025,Ministry,Ministry of Road Transport and Highways,,Ministry of Road Transport and Highways,5758.85,272241.15,278000.0,
+2024-2025,Department,Ministry of Road Transport and Highways,86.,Ministry of Road Transport and Highways,5758.85,272241.15,278000.0,302-305
+2024-2025,Ministry,Ministry of Rural Development,,Ministry of Rural Development,180228.28,5.15,180233.43,
+2024-2025,Department,Department of Rural Development,87.,Ministry of Rural Development,177562.05,4.14,177566.19,306-311
+2024-2025,Department,Department of Land Resources,88.,Ministry of Rural Development,2666.23,1.01,2667.24,312-314
+2024-2025,Ministry,Ministry of Science and Technology,,Ministry of Science and Technology,16537.74,66.2,16603.94,
+2024-2025,Department,Department of Science and Technology,89.,Ministry of Science and Technology,7964.51,64.5,8029.01,315-317
+2024-2025,Department,Department of Biotechnology,90.,Ministry of Science and Technology,2251.52,0.0,2251.52,318-319
+2024-2025,Department,Department of Scientific and Industrial Research,91.,Ministry of Science and Technology,6321.71,1.7,6323.41,320-321
+2024-2025,Ministry,Ministry of Skill Development and Entrepreneurship,,Ministry of Skill Development and Entrepreneurship,3409.63,110.37,3520.0,
+2024-2025,Department,Ministry of Skill Development and Entrepreneurship,92.,Ministry of Skill Development and Entrepreneurship,3409.63,110.37,3520.0,322-325
+2024-2025,Ministry,Ministry of Social Justice and Empowerment,,Ministry of Social Justice and Empowerment,14163.23,62.24,14225.47,
+2024-2025,Department,Department of Social Justice and Empowerment,93.,Ministry of Social Justice and Empowerment,12939.16,61.04,13000.2,326-333
+2024-2025,Department,Department of Empowerment of Persons with Disabilities,94.,Ministry of Social Justice and Empowerment,1224.07,1.2,1225.27,334-336
+2024-2025,Ministry,Department of Space,,Department of Space,7475.22,5567.53,13042.75,
+2024-2025,Department,Department of Space,95.,Department of Space,7475.22,5567.53,13042.75,337-339
+2024-2025,Ministry,Ministry of Statistics and Programme Implementation,,Ministry of Statistics and Programme Implementation,5408.85,44.98,5453.83,
+2024-2025,Department,Ministry of Statistics and Programme Implementation,96.,Ministry of Statistics and Programme Implementation,5408.85,44.98,5453.83,340-341
+2024-2025,Ministry,Ministry of Steel,,Ministry of Steel,324.19,1.47,325.66,
+2024-2025,Department,Ministry of Steel,97.,Ministry of Steel,324.19,1.47,325.66,342-343
+2024-2025,Ministry,Ministry of Textiles,,Ministry of Textiles,4373.7,19.15,4392.85,
+2024-2025,Department,Ministry of Textiles,98.,Ministry of Textiles,4373.7,19.15,4392.85,344-348
+2024-2025,Ministry,Ministry of Tourism,,Ministry of Tourism,2447.85,1.77,2449.62,
+2024-2025,Department,Ministry of Tourism,99.,Ministry of Tourism,2447.85,1.77,2449.62,349-351
+2024-2025,Ministry,Ministry of Tribal Affairs,,Ministry of Tribal Affairs,12968.17,31.83,13000.0,
+2024-2025,Department,Ministry of Tribal Affairs,100.,Ministry of Tribal Affairs,12968.17,31.83,13000.0,352-356
+2024-2025,Ministry,Ministry of Women and Child Development,,Ministry of Women and Child Development,26088.81,3.38,26092.19,
+2024-2025,Department,Ministry of Women and Child Development,101.,Ministry of Women and Child Development,26088.81,3.38,26092.19,357-360
+2024-2025,Ministry,Ministry of Youth Affairs and Sports,,Ministry of Youth Affairs and Sports,3435.85,6.47,3442.32,
+2024-2025,Department,Ministry of Youth Affairs and Sports,102.,Ministry of Youth Affairs and Sports,3435.85,6.47,3442.32,361-365
+2025-2026,Ministry,Ministry of Agriculture and Farmers Welfare,,Ministry of Agriculture and Farmers Welfare,137664.35,92.2,137756.55,
+2025-2026,Department,Department of Agriculture and Farmers Welfare,1.,Ministry of Agriculture and Farmers Welfare,127202.29,87.87,127290.16,1-6
+2025-2026,Department,Department of Agricultural Research and Education,2.,Ministry of Agriculture and Farmers Welfare,10462.06,4.33,10466.39,7-9
+2025-2026,Ministry,Department of Atomic Energy,,Department of Atomic Energy,12071.46,11977.64,24049.1,
+2025-2026,Department,Atomic Energy,3.,Department of Atomic Energy,12071.46,11977.64,24049.1,10-15
+2025-2026,Ministry,Ministry of AYUSH,,Ministry of AYUSH,3937.45,55.45,3992.9,
+2025-2026,Department,Ministry of Ayush,4.,Ministry of AYUSH,3937.45,55.45,3992.9,16-19
+2025-2026,Ministry,Ministry of Chemicals and Fertilisers,,Ministry of Chemicals and Fertilisers,161946.49,18.72,161965.21,
+2025-2026,Department,Department of Chemicals and Petrochemicals,5.,Ministry of Chemicals and Fertilisers,192.07,1.98,194.05,20-21
+2025-2026,Department,Department of Fertilisers,6.,Ministry of Chemicals and Fertilisers,156487.26,15.18,156502.44,22-24
+2025-2026,Department,Department of Pharmaceuticals,7.,Ministry of Chemicals and Fertilisers,5267.16,1.56,5268.72,25-28
+2025-2026,Ministry,Ministry of Civil Aviation,,Ministry of Civil Aviation,2330.31,70.0,2400.31,
+2025-2026,Department,Ministry of Civil Aviation,8.,Ministry of Civil Aviation,2330.31,70.0,2400.31,29-31
+2025-2026,Ministry,Ministry of Coal,,Ministry of Coal,499.0,2.2,501.2,
+2025-2026,Department,Ministry of Coal,9.,Ministry of Coal,499.0,2.2,501.2,32-33
+2025-2026,Ministry,Ministry of Commerce and Industry,,Ministry of Commerce and Industry,12699.92,5746.13,18446.05,
+2025-2026,Department,Department of Commerce,10.,Ministry of Commerce and Industry,5246.99,54.0,5300.99,34-37
+2025-2026,Department,Department for Promotion of Industry and Internal Trade,11.,Ministry of Commerce and Industry,7452.93,5692.13,13145.06,38-43
+2025-2026,Ministry,Ministry of Communications,,Ministry of Communications,55362.0,52743.1,108105.1,
+2025-2026,Department,Department of Posts,12.,Ministry of Communications,26141.51,958.35,27099.86,44-45
+2025-2026,Department,Department of Telecommunications,13.,Ministry of Communications,29220.49,51784.75,81005.24,46-50
+2025-2026,Ministry,"Ministry of Consumer Affairs, Food and Public Distribution",,"Ministry of Consumer Affairs, Food and Public Distribution",215662.44,104.65,215767.09,
+2025-2026,Department,Department of Consumer Affairs,14.,"Ministry of Consumer Affairs, Food and Public Distribution",4276.3,84.42,4360.72,51-53
+2025-2026,Department,Department of Food and Public Distribution,15.,"Ministry of Consumer Affairs, Food and Public Distribution",211386.14,20.23,211406.37,54-57
+2025-2026,Ministry,Ministry of Cooperation,,Ministry of Cooperation,1184.68,1.61,1186.29,
+2025-2026,Department,Ministry of Cooperation,16.,Ministry of Cooperation,1184.68,1.61,1186.29,58-59
+2025-2026,Ministry,Ministry of Corporate Affairs,,Ministry of Corporate Affairs,11444.86,116.33,11561.19,
+2025-2026,Department,Ministry of Corporate Affairs,17.,Ministry of Corporate Affairs,11444.86,116.33,11561.19,60-61
+2025-2026,Ministry,Ministry of Culture,,Ministry of Culture,3168.51,192.45,3360.96,
+2025-2026,Department,Ministry of Culture,18.,Ministry of Culture,3168.51,192.45,3360.96,62-64
+2025-2026,Ministry,Ministry of Defence,,Ministry of Defence,488822.65,192387.62,681210.27,
+2025-2026,Department,Ministry of Defence (Civil),19.,Ministry of Defence,16295.35,12387.62,28682.97,65-68
+2025-2026,Department,Defence Services (Revenue),20.,Ministry of Defence,311732.3,0.0,311732.3,69-70
+2025-2026,Department,Capital Outlay on Defence Services,21.,Ministry of Defence,0.0,180000.0,180000.0,71-73
+2025-2026,Department,Defence Pensions,22.,Ministry of Defence,160795.0,0.0,160795.0,74-75
+2025-2026,Ministry,Ministry of Development of North Eastern Region,,Ministry of Development of North Eastern Region,1882.76,4032.24,5915.0,
+2025-2026,Department,Ministry of Development of North Eastern Region,23.,Ministry of Development of North Eastern Region,1882.76,4032.24,5915.0,76-78
+2025-2026,Ministry,Ministry of Earth Sciences,,Ministry of Earth Sciences,2770.78,879.03,3649.81,
+2025-2026,Department,Ministry of Earth Sciences,24.,Ministry of Earth Sciences,2770.78,879.03,3649.81,79-81
+2025-2026,Ministry,Ministry of Education,,Ministry of Education,128638.98,11.07,128650.05,
+2025-2026,Department,Department of School Education and Literacy,25.,Ministry of Education,78571.3,0.8,78572.1,82-85
+2025-2026,Department,Department of Higher Education,26.,Ministry of Education,50067.68,10.27,50077.95,86-94
+2025-2026,Ministry,Ministry of Electronics and Information Technology,,Ministry of Electronics and Information Technology,25583.11,443.14,26026.25,
+2025-2026,Department,Ministry of Electronics and Information Technology,27.,Ministry of Electronics and Information Technology,25583.11,443.14,26026.25,95-99
+2025-2026,Ministry,"Ministry of Environment, Forests and Climate Change",,"Ministry of Environment, Forests and Climate Change",3276.82,136.0,3412.82,
+2025-2026,Department,"Ministry of Environment, Forests and Climate Change",28.,"Ministry of Environment, Forests and Climate Change",3276.82,136.0,3412.82,100-104
+2025-2026,Ministry,Ministry of External Affairs,,Ministry of External Affairs,19519.73,996.88,20516.61,
+2025-2026,Department,Ministry of External Affairs,29.,Ministry of External Affairs,19519.73,996.88,20516.61,105-107
+2025-2026,Ministry,Ministry of Finance,,Ministry of Finance,1717466.84,221534.42,1939001.26,
+2025-2026,Department,Department of Economic Affairs,30.,Ministry of Finance,2400.24,46613.63,49013.87,108-113
+2025-2026,Department,Department of Expenditure,31.,Ministry of Finance,540.52,63.31,603.83,114-115
+2025-2026,Department,Department of Financial Services,32.,Ministry of Finance,1620.01,68.13,1688.14,116-119
+2025-2026,Department,Department of Public Enterprises,33.,Ministry of Finance,28.6,0.57,29.17,120-121
+2025-2026,Department,Department of Investment and Public Asset Management (DIPAM),34.,Ministry of Finance,55.43,1.7,57.13,122-122
+2025-2026,Department,Department of Revenue,35.,Ministry of Finance,132235.12,609.24,132844.36,123-125
+2025-2026,Department,Direct Taxes,36.,Ministry of Finance,9473.29,1425.16,10898.45,126-127
+2025-2026,Department,Indirect Taxes,37.,Ministry of Finance,40904.23,1984.6,42888.83,128-129
+2025-2026,Department,Indian Audit and Accounts Department,38.,Ministry of Finance,6238.41,172.61,6411.02,130-132
+2025-2026,Department,Interest Payments,39.,Ministry of Finance,1276337.98,0.0,1276337.98,133-134
+2025-2026,Department,Repayment of Debt,40.,Ministry of Finance,0.0,0.0,0.0,135-136
+2025-2026,Department,Pensions,41.,Ministry of Finance,90186.0,0.0,90186.0,137-138
+2025-2026,Department,Transfers to States,42.,Ministry of Finance,157447.01,170595.47,328042.48,139-141
+2025-2026,Ministry,"Ministry of Fisheries, Animal Husbandry and Dairying",,"Ministry of Fisheries, Animal Husbandry and Dairying",6935.5,608.57,7544.07,
+2025-2026,Department,Department of Fisheries,43.,"Ministry of Fisheries, Animal Husbandry and Dairying",2681.05,22.62,2703.67,142-143
+2025-2026,Department,Department of Animal Husbandry and Dairying,44.,"Ministry of Fisheries, Animal Husbandry and Dairying",4254.45,585.95,4840.4,144-147
+2025-2026,Ministry,Ministry of Food Processing Industries,,Ministry of Food Processing Industries,4361.58,2.64,4364.22,
+2025-2026,Department,Ministry of Food Processing Industries,45.,Ministry of Food Processing Industries,4361.58,2.64,4364.22,148-150
+2025-2026,Ministry,Ministry of Health and Family Welfare,,Ministry of Health and Family Welfare,96232.86,3625.7,99858.56,
+2025-2026,Department,Department of Health and Family Welfare,46.,Ministry of Health and Family Welfare,92333.43,3624.44,95957.87,151-160
+2025-2026,Department,Department of Health Research,47.,Ministry of Health and Family Welfare,3899.43,1.26,3900.69,161-162
+2025-2026,Ministry,Ministry of Heavy Industries,,Ministry of Heavy Industries,7178.23,502.0,7680.23,
+2025-2026,Department,Ministry of Heavy Industries,48.,Ministry of Heavy Industries,7178.23,502.0,7680.23,163-165
+2025-2026,Ministry,Ministry of Home Affairs,,Ministry of Home Affairs,210799.27,22411.41,233210.68,
+2025-2026,Department,Ministry of Home Affairs,49.,Ministry of Home Affairs,4161.22,395.97,4557.19,166-169
+2025-2026,Department,Cabinet,50.,Ministry of Home Affairs,765.72,258.58,1024.3,170-171
+2025-2026,Department,Police,51.,Ministry of Home Affairs,143811.87,16579.19,160391.06,172-177
+2025-2026,Department,Andaman and Nicobar Islands,52.,Ministry of Home Affairs,5656.98,555.08,6212.06,178-185
+2025-2026,Department,Chandigarh,53.,Ministry of Home Affairs,5547.17,640.31,6187.48,186-190
+2025-2026,Department,Dadra and Nagar Haveli and Daman and Diu,54.,Ministry of Home Affairs,1710.0,1070.0,2780.0,191-196
+2025-2026,Department,Ladakh,55.,Ministry of Home Affairs,2450.0,2242.15,4692.15,197-202
+2025-2026,Department,Lakshadweep,56.,Ministry of Home Affairs,1296.04,290.12,1586.16,203-208
+2025-2026,Department,Transfers to Delhi,57.,Ministry of Home Affairs,968.01,380.0,1348.01,209-209
+2025-2026,Department,Transfers to Jammu and Kashmir,58.,Ministry of Home Affairs,41000.07,0.0,41000.07,210-210
+2025-2026,Department,Transfers to Puducherry,59.,Ministry of Home Affairs,3432.19,0.01,3432.2,211-211
+2025-2026,Ministry,Ministry of Housing and Urban Affairs,,Ministry of Housing and Urban Affairs,59153.62,37623.38,96777.0,
+2025-2026,Department,Ministry of Housing and Urban Affairs,60.,Ministry of Housing and Urban Affairs,59153.62,37623.38,96777.0,212-218
+2025-2026,Ministry,Ministry of Information and Broadcasting,,Ministry of Information and Broadcasting,4314.59,43.79,4358.38,
+2025-2026,Department,Ministry of Information and Broadcasting,61.,Ministry of Information and Broadcasting,4314.59,43.79,4358.38,219-221
+2025-2026,Ministry,Ministry of Jal Shakti,,Ministry of Jal Shakti,98945.31,557.54,99502.85,
+2025-2026,Department,"Department of Water Resources, River Development and Ganga Rejuvenation",62.,Ministry of Jal Shakti,24720.49,556.34,25276.83,222-229
+2025-2026,Department,Department of Drinking Water and Sanitation,63.,Ministry of Jal Shakti,74224.82,1.2,74226.02,230-231
+2025-2026,Ministry,Ministry of Labour and Employment,,Ministry of Labour and Employment,32606.92,39.27,32646.19,
+2025-2026,Department,Ministry of Labour and Employment,64.,Ministry of Labour and Employment,32606.92,39.27,32646.19,232-235
+2025-2026,Ministry,Ministry of Law and Justice,,Ministry of Law and Justice,5600.78,249.59,5850.37,
+2025-2026,Department,Law and Justice,65.,Ministry of Law and Justice,4807.22,191.02,4998.24,236-238
+2025-2026,Department,Election Commission,66.,Ministry of Law and Justice,302.98,2.0,304.98,239-239
+2025-2026,Department,Supreme Court of India,67.,Ministry of Law and Justice,490.58,56.57,547.15,240-240
+2025-2026,Ministry,"Ministry of Micro, Small and Medium Enterprises",,"Ministry of Micro, Small and Medium Enterprises",22452.42,715.73,23168.15,
+2025-2026,Department,"Ministry of Micro, Small and Medium Enterprises",68.,"Ministry of Micro, Small and Medium Enterprises",22452.42,715.73,23168.15,241-247
+2025-2026,Ministry,Ministry of Mines,,Ministry of Mines,2958.91,79.09,3038.0,
+2025-2026,Department,Ministry of Mines,69.,Ministry of Mines,2958.91,79.09,3038.0,248-250
+2025-2026,Ministry,Ministry of Minority Affairs,,Ministry of Minority Affairs,3346.28,3.72,3350.0,
+2025-2026,Department,Ministry of Minority Affairs,70.,Ministry of Minority Affairs,3346.28,3.72,3350.0,251-254
+2025-2026,Ministry,Ministry of New and Renewable Energy,,Ministry of New and Renewable Energy,26542.18,7.2,26549.38,
+2025-2026,Department,Ministry of New and Renewable Energy,71.,Ministry of New and Renewable Energy,26542.18,7.2,26549.38,255-258
+2025-2026,Ministry,Ministry of Panchayati Raj,,Ministry of Panchayati Raj,1170.9,14.1,1185.0,
+2025-2026,Department,Ministry of Panchayati Raj,72.,Ministry of Panchayati Raj,1170.9,14.1,1185.0,259-260
+2025-2026,Ministry,Ministry of Parliamentary Affairs,,Ministry of Parliamentary Affairs,59.9,6.66,66.56,
+2025-2026,Department,Ministry of Parliamentary Affairs,73.,Ministry of Parliamentary Affairs,59.9,6.66,66.56,261-261
+2025-2026,Ministry,"Ministry of Personnel, Public Grievances and Pensions",,"Ministry of Personnel, Public Grievances and Pensions",2459.14,249.39,2708.53,
+2025-2026,Department,"Ministry of Personnel, Public Grievances and Pensions",74.,"Ministry of Personnel, Public Grievances and Pensions",2408.69,247.77,2656.46,262-264
+2025-2026,Department,Central Vigilance Commission,75.,"Ministry of Personnel, Public Grievances and Pensions",50.45,1.62,52.07,265-265
+2025-2026,Ministry,Ministry of Petroleum and Natural Gas,,Ministry of Petroleum and Natural Gas,12700.77,6626.13,19326.9,
+2025-2026,Department,Ministry of Petroleum and Natural Gas,76.,Ministry of Petroleum and Natural Gas,12700.77,6626.13,19326.9,266-269
+2025-2026,Ministry,Ministry of Planning,,Ministry of Planning,972.35,33.71,1006.06,
+2025-2026,Department,Ministry of Planning,77.,Ministry of Planning,972.35,33.71,1006.06,270-271
+2025-2026,Ministry,"Ministry of Ports, Shipping and Waterways",,"Ministry of Ports, Shipping and Waterways",1709.23,1761.35,3470.58,
+2025-2026,Department,"Ministry of Ports, Shipping and Waterways",78.,"Ministry of Ports, Shipping and Waterways",1709.23,1761.35,3470.58,272-275
+2025-2026,Ministry,Ministry of Power,,Ministry of Power,21188.59,658.41,21847.0,
+2025-2026,Department,Ministry of Power,79.,Ministry of Power,21188.59,658.41,21847.0,276-280
+2025-2026,Ministry,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",1830.85,76.05,1906.9,
+2025-2026,Department,"Staff, Household and Allowances of the President",80.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",125.63,16.2,141.83,281-281
+2025-2026,Department,Lok Sabha,81.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",878.1,24.9,903.0,282-282
+2025-2026,Department,Rajya Sabha,82.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",400.89,13.0,413.89,283-284
+2025-2026,Department,Secretariat of the Vice-President,83.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",12.11,0.31,12.42,285-285
+2025-2026,Department,Union Public Service Commission,84.,"The President, Parliament, Union Public Service Commission and the Secretariat of the Vice President",414.12,21.64,435.76,286-286
+2025-2026,Ministry,Ministry of Railways,,Ministry of Railways,3445.18,252000.0,255445.18,
+2025-2026,Department,Ministry of Railways,85.,Ministry of Railways,3445.18,252000.0,255445.18,287-292
+2025-2026,Ministry,Ministry of Road Transport and Highways,,Ministry of Road Transport and Highways,15092.01,272241.15,287333.16,
+2025-2026,Department,Ministry of Road Transport and Highways,86.,Ministry of Road Transport and Highways,15092.01,272241.15,287333.16,293-296
+2025-2026,Ministry,Ministry of Rural Development,,Ministry of Rural Development,190400.28,5.25,190405.53,
+2025-2026,Department,Department of Rural Development,87.,Ministry of Rural Development,187750.29,4.24,187754.53,297-301
+2025-2026,Department,Department of Land Resources,88.,Ministry of Rural Development,2649.99,1.01,2651.0,302-303
+2025-2026,Ministry,Ministry of Science and Technology,,Ministry of Science and Technology,18515.86,20097.46,38613.32,
+2025-2026,Department,Department of Science and Technology,89.,Ministry of Science and Technology,8413.05,20095.85,28508.9,304-306
+2025-2026,Department,Department of Biotechnology,90.,Ministry of Science and Technology,3446.64,0.0,3446.64,307-308
+2025-2026,Department,Department of Scientific and Industrial Research,91.,Ministry of Science and Technology,6656.17,1.61,6657.78,309-310
+2025-2026,Ministry,Ministry of Skill Development and Entrepreneurship,,Ministry of Skill Development and Entrepreneurship,6017.04,83.06,6100.1,
+2025-2026,Department,Ministry of Skill Development and Entrepreneurship,92.,Ministry of Skill Development and Entrepreneurship,6017.04,83.06,6100.1,311-313
+2025-2026,Ministry,Ministry of Social Justice and Empowerment,,Ministry of Social Justice and Empowerment,14873.22,12.78,14886.0,
+2025-2026,Department,Department of Social Justice and Empowerment,93.,Ministry of Social Justice and Empowerment,13599.42,11.58,13611.0,314-320
+2025-2026,Department,Department of Empowerment of Persons with Disabilities,94.,Ministry of Social Justice and Empowerment,1273.8,1.2,1275.0,321-323
+2025-2026,Ministry,Department of Space,,Department of Space,7312.57,6103.63,13416.2,
+2025-2026,Department,Department of Space,95.,Department of Space,7312.57,6103.63,13416.2,324-326
+2025-2026,Ministry,Ministry of Statistics and Programme Implementation,,Ministry of Statistics and Programme Implementation,5426.19,44.87,5471.06,
+2025-2026,Department,Ministry of Statistics and Programme Implementation,96.,Ministry of Statistics and Programme Implementation,5426.19,44.87,5471.06,327-328
+2025-2026,Ministry,Ministry of Steel,,Ministry of Steel,364.22,2997.78,3362.0,
+2025-2026,Department,Ministry of Steel,97.,Ministry of Steel,364.22,2997.78,3362.0,329-330
+2025-2026,Ministry,Ministry of Textiles,,Ministry of Textiles,5252.89,19.11,5272.0,
+2025-2026,Department,Ministry of Textiles,98.,Ministry of Textiles,5252.89,19.11,5272.0,331-334
+2025-2026,Ministry,Ministry of Tourism,,Ministry of Tourism,2534.93,6.13,2541.06,
+2025-2026,Department,Ministry of Tourism,99.,Ministry of Tourism,2534.93,6.13,2541.06,335-337
+2025-2026,Ministry,Ministry of Tribal Affairs,,Ministry of Tribal Affairs,14894.08,31.73,14925.81,
+2025-2026,Department,Ministry of Tribal Affairs,100.,Ministry of Tribal Affairs,14894.08,31.73,14925.81,338-342
+2025-2026,Ministry,Ministry of Women and Child Development,,Ministry of Women and Child Development,26884.99,4.7,26889.69,
+2025-2026,Department,Ministry of Women and Child Development,101.,Ministry of Women and Child Development,26884.99,4.7,26889.69,343-346
+2025-2026,Ministry,Ministry of Youth Affairs and Sports,,Ministry of Youth Affairs and Sports,3788.49,5.81,3794.3,
+2025-2026,Department,Ministry of Youth Affairs and Sports,102.,Ministry of Youth Affairs and Sports,3788.49,5.81,3794.3,347-350
